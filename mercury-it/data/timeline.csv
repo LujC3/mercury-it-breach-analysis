@@ -1,0 +1,16 @@
+date,event,category,actor
+2022-11-30,Mercury IT detects unauthorised access to server environment,Detection,Mercury IT
+2022-11-30,External specialist hired; NCSC and NZ Police notified,Response,Mercury IT
+2022-11-30,Privacy Commissioner notified of cyber security attack,Notification,Mercury IT
+2022-12-01,"Accuro notifies 34,000 members of third-party incident",Disclosure,Accuro
+2022-12-01,Accuro confirms core systems inaccessible but no evidence of data compromise,Assessment,Accuro
+2022-12-06,Privacy Commissioner publicly confirms ransomware attack on Mercury IT,Disclosure,OPC
+2022-12-06,"Ministry of Justice confirms 14,500 coronial files and 4,000 post-mortems affected",Disclosure,MoJ
+2022-12-06,"Health NZ confirms 8,500 bereavement + 5,500 cardiac registry records affected",Disclosure,Health NZ
+2022-12-06,Six health regulatory boards confirmed affected,Disclosure,Health NZ
+2022-12-06,Privacy Commissioner announces compliance investigation,Regulatory,OPC
+2022-12-06,BusinessNZ and NZ National Nurses Association confirmed affected,Disclosure,Various
+2022-12-07,NCSC confirms leading response with CERT NZ and NZ Police support,Response,NCSC
+2022-12-20,LockBit ransomware group claims responsibility; 500TB data alleged,Attribution,LockBit
+2023-01-15,OPC compliance investigation formally opened,Regulatory,OPC
+2023-06-01,Remediation and system restoration ongoing for affected organisations,Recovery,Various

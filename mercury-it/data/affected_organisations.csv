@@ -1,0 +1,12 @@
+org,type,sector,data_affected,sensitivity,users_affected,critical
+Ministry of Justice,Government,Justice,"14,500 coronial files (body transportation); 4,000 post-mortem examinations (March 2020 – Nov 2022)",Highly Sensitive,,True
+Te Whatu Ora (Health NZ),Government,Health,"8,500 bereavement care records; 5,500 cardiac inherited disease registry records",Highly Sensitive,14000,True
+Accuro Health Insurance,Private,Health Insurance,"Member personal data, health claims — 34,000 members",Sensitive,34000,True
+BusinessNZ,Private,Business Advocacy,"Organisational data, member information",Confidential,,False
+NZ National Nurses Association,Private,Health Workforce,"Member records, professional data",Personal Information,,False
+Optometrists & Dispensing Opticians Board,Regulatory,Health Regulation,"Practitioner registration data, complaints",Confidential,,False
+Chiropractic Board,Regulatory,Health Regulation,Practitioner registration data,Confidential,,False
+Podiatrists Board,Regulatory,Health Regulation,Practitioner registration data,Confidential,,False
+NZ Psychologists Board,Regulatory,Health Regulation,"Practitioner registration data, potentially complaint records",Sensitive,,False
+Dietitians Board,Regulatory,Health Regulation,Practitioner registration data,Confidential,,False
+Physiotherapy Board,Regulatory,Health Regulation,Practitioner registration data,Confidential,,False

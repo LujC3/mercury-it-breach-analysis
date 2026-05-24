@@ -1,0 +1,18 @@
+{
+  "target": "Mercury IT",
+  "type": "Managed Service Provider (MSP)",
+  "location": "Wellington and Auckland, NZ",
+  "employees": 25,
+  "services": [
+    "IT infrastructure",
+    "Telecoms",
+    "Cybersecurity consulting",
+    "Tech support"
+  ],
+  "ransomware_group": "LockBit",
+  "data_claimed_tb": 500,
+  "breach_date": "2022-11-30",
+  "disclosure_date": "2022-12-06",
+  "attack_type": "Supply chain ransomware \u2014 MSP compromise cascading to downstream clients",
+  "response_led_by": "NCSC (GCSB), supported by CERT NZ and NZ Police"
+}

@@ -1,0 +1,12 @@
+metric,value,category
+Organisations directly affected,11+,Scale
+Government agencies impacted,"2 (MoJ, Health NZ)",Scale
+Health regulatory boards disrupted,6,Scale
+Coronial files inaccessible,"14,500",Data
+Post-mortem examination records inaccessible,"4,000",Data
+Bereavement care records inaccessible,"8,500",Data
+Cardiac disease registry records inaccessible,"5,500",Data
+Accuro members potentially affected,"34,000",Individuals
+Data claimed by LockBit,500 TB,Scale
+Mercury IT employees,25,Context
+Downstream organisations per MSP employee,0.44 orgs/employee,Concentration
